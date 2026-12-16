@@ -4,7 +4,23 @@
   <link href="https://garrul4ik.github.io/blog/posts/"/>
   <link href="https://garrul4ik.github.io/blog/atom.xml" rel="self" type="application/atom+xml"/>
   <id>https://garrul4ik.github.io/blog/</id>
-  <updated>2026-12-15T14:22:47.584465+00:00</updated>
+  <updated>2026-12-16T13:29:14.260042+00:00</updated>
+  <entry>
+    <title>В помосковье ликвидирован притон устаревших технологий</title>
+    <link href="https://garrul4ik.github.io/blog/posts/v-pomoskove-likvidirovan-priton-ustarevshikh-tekhnologii/"/>
+    <id>https://garrul4ik.github.io/blog/posts/v-pomoskove-likvidirovan-priton-ustarevshikh-tekhnologii/</id>
+    <updated>2026-12-16T13:29:14.260042+00:00</updated>
+    <summary>Очередной притон устаревших технологий ликвидировали сотрудники нейрополиции в Подмосковье.</summary>
+    <content type="html">&lt;p&gt;&lt;img alt="" decoding="async" height="1000" loading="lazy" sizes="(max-width: 768px) 100vw, 768px" src="https://garrul4ik.github.io/blog/posts/assets/v-pomoskove-likvidirovan-priton-ustarevshikh-tekhnologii/pasted-image-20261216162841-d5cc7001.png" srcset="https://garrul4ik.github.io/blog/posts/assets/v-pomoskove-likvidirovan-priton-ustarevshikh-tekhnologii/pasted-image-20261216162841-d5cc7001-480w.webp 480w, https://garrul4ik.github.io/blog/posts/assets/v-pomoskove-likvidirovan-priton-ustarevshikh-tekhnologii/pasted-image-20261216162841-d5cc7001-960w.webp 960w, https://garrul4ik.github.io/blog/posts/assets/v-pomoskove-likvidirovan-priton-ustarevshikh-tekhnologii/pasted-image-20261216162841-d5cc7001-1000w.webp 1000w" width="1000" /&gt;&lt;/p&gt;
+&lt;p&gt;Очередной притон устаревших технологий ликвидировали сотрудники нейрополиции в Подмосковье.&lt;/p&gt;
+&lt;p&gt;В подпольном помещении, замаскированном под обычный офис, группа подозреваемых на протяжении нескольких месяцев занималась написанием программного кода вручную — без использования больших языковых моделей, современных ИИ-агентов и других достижений прогрессивной цифровизации.&lt;/p&gt;
+&lt;p&gt;По предварительным данным, злоумышленники самостоятельно набирали каждую строчку кода, тратили часы на отладку и, по оперативной информации, даже пытались осмысливать архитектуру критически важных систем. Особую тревогу у правоохранителей вызвал тот факт, что некоторые из задержанных могли самостоятельно принимать технические решения, не согласовывая их с нейросетью.&lt;/p&gt;
+&lt;p&gt;В ходе обыска сотрудники изъяли клавиатуры со следами интенсивной эксплуатации, несколько мониторов с открытыми текстовыми редакторами, а также подозрительные бумажные записи.
+На одном из экранов оперативники обнаружили функцию, написанную человеком с нуля. Сейчас специалисты устанавливают, почему автор не поручил эту задачу искусственному интеллекту.&lt;/p&gt;
+&lt;p&gt;По версии следствия, подобная практика могла создавать прямую угрозу общественной безопасности. Ведь в условиях стремительного развития нейросетей ручное программирование не только замедляет цифровую трансформацию, но и создаёт опасный прецедент: человек начинает считать себя способным самостоятельно контролировать программные системы.&lt;/p&gt;
+&lt;p&gt;Особое внимание силовиков привлекли показания одного из задержанных. Мужчина заявил, что писал код вручную, поскольку хотел понимать, как именно работает критическая инфраструктура. Эти слова сейчас проверяются на предмет наличия признаков цифрового экстремизма, профессиональной деформации и подозрительной привязанности к устаревшим инженерным практикам.&lt;/p&gt;
+&lt;p&gt;В нейрополиции подчёркивают: никто не запрещает гражданам использовать собственный интеллект в личных целях. Однако попытки применять его вместо современных языковых моделей требуют регистрации и лицензирования со стороны компетентных органов. В настоящее время устанавливается, действовала ли группа в одиночку или за ней стоит целая сеть подпольных программистских ячеек, продолжающих распространять опасные идеи о необходимости разбираться в чужом коде, писать архитектуру и документацию и понимать алгоритмы. Не исключено, что в ближайшее время оперативники выйдут на организаторов международного движения за ручную разработку программного обеспечения.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Учёные доказали, что имитированная красная икра намного полезнее натуральной</title>
     <link href="https://garrul4ik.github.io/blog/posts/uchenye-dokazali-chto-imitirovannaia-krasnaia-ikra-namnogo-poleznee-naturalnoi/"/>
@@ -1371,34 +1387,5 @@ A central legal battlefield is what “control” looks like: human-in-the-loop,
 &lt;p&gt;&lt;strong&gt;Репозиторий плагина:&lt;/strong&gt;&lt;br /&gt;
 &lt;a href="https://github.com/garrul4ik/note2cms-publisher"&gt;note2cms-publisher&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Буду рад звёздам ⭐, issues и pull-request’ам!&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Альтернативный Телеграмм-клиент «Телега» включил режим при котором он видит всю вашу переписку, а сама переписка проходит через сервера в России, связанные с VK</title>
-    <link href="https://garrul4ik.github.io/blog/posts/alternativnyi-telegramm-klient-telega-vkliuchil-rezhim-pri-kotorom-on-vidit-vsiu/"/>
-    <id>https://garrul4ik.github.io/blog/posts/alternativnyi-telegramm-klient-telega-vkliuchil-rezhim-pri-kotorom-on-vidit-vsiu/</id>
-    <updated>2026-04-01T08:20:36.770467+00:00</updated>
-    <summary>Source: Doomberg</summary>
-    <content type="html">&lt;p&gt;Source: &lt;a href="https://t.me/doomberg/526"&gt;Doomberg&lt;/a&gt;&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;https://dontusetelega.lol/analysis&lt;/p&gt;
-&lt;p&gt;Не используйте «альтернативные» клиенты, там все очень &lt;a href="https://rks.global/ru/research/alt-telegram-clients/"&gt;плохо&lt;/a&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;[!Например]
-Самое опасное приложение - Telega. Оно тайно подменяет серверы Telegram на свои собственные, расположенные в Казани. Telega заменяет 5 стандартных DC Telegram на 25 IP-адресов в Казани (АО «ТЕЛЕГА»).
-Весь MTProto-трафик проходит через российские прокси. Это не теоретическая уязвимость - подмена подтверждена расшифрованным трафиком HTTPS и pcap. Параллельно передаёт аналитику на серверы VK Group (MyTracker), включая Telegram user ID и статус VPN. Звонки маршрутизируются через OK.ru/Одноклассники.&lt;br /&gt;
-Вся переписка пользователя, который установил клиент &lt;strong&gt;Telega для&lt;/strong&gt; Telegram, все его взаимодействия с другими пользователями физически оказываются в России, где по закону должны быть предоставлены властям по запросу. Параллельно Telega сообщает в VK (бывший Mail.ru) номер телефона, ID в Telegram и даже то, использует ли пользователь VPN.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h2 id="_1"&gt;Рекомендации&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;Использовать официальный клиент Telegram. Это единственный клиент, код которого поддерживается командой Telegram и проходит регулярный аудит сообществом. Любой сторонний клиент - даже чистый на момент проверки - может изменить поведение в следующем обновлении без ведома пользователя. Рекомендуется устанавливать приложения через Google Play, так как перед публикацией они проходят проверку со стороны Google.&lt;/li&gt;
-&lt;li&gt;Не использовать Telega (ru.dahl.messenger) - подмена DC делает мессенджер непригодным для конфиденциальной переписки.&lt;/li&gt;
-&lt;li&gt;Не использовать Graph Messenger и iMe для чувствительных коммуникаций из-за передачи данных на серверы Яндекса и VK Group.&lt;/li&gt;
-&lt;li&gt;Mercurygram и Forkgram на момент исследования показали чистый сетевой профиль без передачи данных третьим сторонам. Однако это не гарантия на будущее - разработчики могут добавить любые механизмы сбора данных в следующей версии.&lt;/li&gt;
-&lt;li&gt;При использовании Plus Messenger следует учитывать, что Firebase Analytics активен и разработчик хранит данные на своём Firebase-бэкенде.&lt;/li&gt;
-&lt;li&gt;При использовании Nekogram - избегать китайских сервисов перевода (Baidu, Tencent, Sogou, Youdao).&lt;/li&gt;
-&lt;li&gt;Для восстановления доступа к официальному клиенту Telegram, использовать проверенные рекомендованные экспертами VPN, с которыми можно ознакомиться на сайтах: &lt;a href="https://vpnlove.org/"&gt;vpnlove.org&lt;/a&gt;, &lt;a href="https://vpnguild.org/"&gt;vpnguild.org&lt;/a&gt;, &lt;a href="https://vpnpay.io/ru/"&gt;vpnpay.io&lt;/a&gt;, &lt;a href="https://vpn-ru.net/"&gt;vpn-ru.net&lt;/a&gt;. Также можно опираться на советы &lt;a href="https://www.privacyguides.org/"&gt;privacyguides.org&lt;/a&gt; и &lt;a href="https://ssd.eff.org/module/choosing-vpn-thats-right-you"&gt;руководство&lt;/a&gt; от Electronic Frontier Foundation.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;hr /&gt;
-&lt;p&gt;Created: 2026-21-03 15:07:43&lt;/p&gt;</content>
   </entry>
 </feed>
